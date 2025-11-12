@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Interactuando con componentes</title>
+</head>
+<body>
+      <h1>Encuestas de interes</h1>
+    <main>
+        <div>
+          <h3>Diseño web</h3>
+          <button onclick="votarWeb()">Vota por mi!</button>
+          <p>Total votos: <span id="votos-web"> 0 </span></p>
+        </div>
+    
+        <div>
+          <h3>JavaScript</h3>
+          <button onclick="votarJs()">Vota por mi!</button>
+          <p>Total votos: <span id="votos-js"> 0 </span></p>
+        </div>
+    
+        <div>
+          <h3>Bases de datos</h3>
+          <button onclick="votarBd()">Vota por mi!</button>
+          <p>Total votos: <span id="votos-bd"> 0 </span></p>
+    </main>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
